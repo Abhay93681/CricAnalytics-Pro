@@ -1,0 +1,15 @@
+
+streamlit
+pandas
+numpy
+plotly
+scikit-learn==1.9.1
+joblib
+scipy
+requests
+python-dotenv
+groq
+streamlit-autorefresh
+reportlab
+openpyxl
+pyarrow

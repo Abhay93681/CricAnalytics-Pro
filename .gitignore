@@ -1,0 +1,47 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.bak
+.streamlit/secrets.toml
+app_old.py
+app_*_backup.py
+ai_assistant_backup.py
+test_groq.py
+data/deliveries.csv
+data/*.bak
+.env
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+
+# API secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Large datasets
+data/deliveries.csv
+data/*.bak
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Old versions
+appv3.py
+appv4.py
+appv6.py
+app_old.py
+app_*_backup.py
+ai_assistant_backup.py
+download_old.py
+test_groq.py
+ai_assistantbackup.py
+live_cricket1.py
